@@ -1,3 +1,4 @@
+# DEV BUILD (fork only, not for the PR): trigger a build of the adk-go trim carry from a personal fork.
 # 🍴 PLANEO FORK ONLY — the golang-adk image of our kagent integration branches: `planeo/main` (upstream main + our
 # fixes — where upstream PRs are cut) and the release lines `planeo/v<kagent version>` (that tag + the same fixes — what
 # we RUN, paired with the kagent we deploy; e.g. planeo/v1.0.0). A THIN caller of the Vionix reusable
